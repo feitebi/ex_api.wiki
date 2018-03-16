@@ -9,7 +9,4 @@ The api interface to exchanges of world.
 ![](https://github.com/feitebi/ex_api/blob/master/UI-sample/api.png)
 
 The smart order system.
-![](https://github.com/feitebi/ex_api/blob/master/UI-sample/contract.png)
-
-The smart order system.
 ![](https://github.com/feitebi/ex_api/blob/master/UI-sample/order.png)
